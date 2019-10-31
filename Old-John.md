@@ -1,0 +1,1 @@
+Old John is a quirky 76 year old guy who lives alone near the edge of the forest and lives from beet growing. Since his wife is no longer alive, he has become even more cranky. He believes in ghosts and is often out in the middle of the night with his shotgun to shoot ghosts (in his opinion they're not dead enough yet).

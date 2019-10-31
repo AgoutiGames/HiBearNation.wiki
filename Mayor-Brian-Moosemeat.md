@@ -1,0 +1,11 @@
+The mayor of the village "Holenbukett" is called "Brian Moosemeat". He is 52 years old, married to his 46 year old wife and has two daughters, Elly and Sally. He has been mayor for fourteen years and is a very religious guy. That's why he and the Reverend are really good friends. They meet every Sunday near the lake in the forest to fish. Mostly they also get drunk and then lie unconscious near the campsite in the grass until they are sober enough to go home.  
+
+The Moosemeat family has lived in this area since the days of the first settlers. Their family tree is deeply rooted in this region. The great-grandfather, Steven Moosemeat, for example, was the first to sell liquor illegally and thus made a considerable fortune. This fortune, people whisper, secures Brian's office as mayor.  
+
+In the more than 120-year history of "Holenbukett" there were only seventeen mayors in all who were not related, at least not by marriage, to the "Moosemeat" family. So one can say that the village is really dominated by this clan. But since everyone knows everyone anyway and also somehow everyone hates everyone, that's not too bad.
+
+The mayor basically has no special function. He is the one who opens the often held drunkenness by a boring pompous speech, or who inaugurates one of the numerous barns that are built annually, where of course a lot of alcohol is drunk. Sometimes, when someone dies, he has to look sad at funerals and give a pompous speech. Then there is food and alcohol. That is again very pleasing. 
+
+Rarely, if someone dies unnaturally because he was eaten by a bear, someone was shot again or rival neighbours ran each other over with the tractor, the mayor also gives interviews for the village newspaper. In serious cases he even appears on the local radio station. But since his terrible babbling is hard to understand anyway and he doesn't really know how to articulate, these appearances are consistently avoided in the best possible way. 
+
+His daughters, Elly and Sally, are very different characters. 

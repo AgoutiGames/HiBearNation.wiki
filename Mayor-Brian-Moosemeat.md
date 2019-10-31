@@ -8,4 +8,4 @@ The mayor basically has no special function. He is the one who opens the often h
 
 Rarely, if someone dies unnaturally because he was eaten by a bear, someone was shot again or rival neighbours ran each other over with the tractor, the mayor also gives interviews for the village newspaper. In serious cases he even appears on the local radio station. But since his terrible babbling is hard to understand anyway and he doesn't really know how to articulate, these appearances are consistently avoided in the best possible way. 
 
-His daughters, Elly and Sally, are very different characters. 
+His daughters, [Elly](https://github.com/AgoutiGames/HiBearNation/wiki/Elly-Moosemeat) and [Sally](https://github.com/AgoutiGames/HiBearNation/wiki/Sally-Moosemeat), are very different characters. 

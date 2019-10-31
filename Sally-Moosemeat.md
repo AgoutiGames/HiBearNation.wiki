@@ -7,5 +7,5 @@ She loves Linux operating systems and usually walks around with a big plush peng
 She's considered unathletic, but she's not fat.  
 "Sport" she says, "is only a rhythmically celebrated movement ritual, invented so that the stupid masses can beat each other up and inflict pain on each other without slipping into illegality."
 
-She has brown, shoulder-length hair, brown eyes, is about 4ft 7' (1,40m) tall.  
+She has brown, shoulder-length hair, brown eyes, is about 5ft 2' (~1,60m) tall.  
 She also loves horses, cycling and Indian food.

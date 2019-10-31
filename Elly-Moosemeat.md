@@ -1,0 +1,1 @@
+Elly is still attending middle school and there are rumours that she is a Satanist. When she was nine years old she slaughtered a chicken and uploaded the video to "Infartgam". A psychologist confirmed her narcissism. Her dazzling beauty also promotes her self-love. At a glance, she can make almost anyone give her what she wants.

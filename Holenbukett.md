@@ -24,4 +24,4 @@ The farmhouses in the area are all very old. Some of them date back to the time 
 
 Ten years ago, televisions were rare, and those with computers were viewed suspiciously and secretly accused of witchcraft. The Internet is regarded as nonsense and useless pagan innovation. The mailmen avoid the village. Therefore only every week a big truck drives up the main street and unloads all letters and parcels.
 
-Many of the state's conservationists lament the dump at the southern end of the village. It is not very big, but there are waste dumps from the 60s. At that time the government did not know where to hide the nuclear waste. The village agreed to take in 220 pounds (~100kg) and store them on its dump. One day the garbage was supposed to be removed - but that never happened. 
+Many of the state's conservationists lament the dump at the southern end of the village. It is not very big, but there are waste dumps from the 60s. At that time the government did not know where to hide the nuclear waste. The village agreed to take in 220 pounds (~100kg) and store them on its dump. One day the waste was supposed to be removed - but that never happened. 
